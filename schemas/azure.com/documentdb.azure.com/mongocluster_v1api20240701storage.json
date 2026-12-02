@@ -138,7 +138,7 @@
           "type": "object"
         },
         "properties": {
-          "description": "Storage version of v1api20240701.MongoClusterProperties\nThe properties of a mongo cluster.",
+          "description": "Storage version of v1api20240701.MongoClusterProperties\nThe properties of a DocumentDB cluster.",
           "properties": {
             "$propertyBag": {
               "additionalProperties": {
@@ -357,7 +357,7 @@
       "type": "object"
     },
     "status": {
-      "description": "Storage version of v1api20240701.MongoCluster_STATUS\nRepresents a mongo cluster resource.",
+      "description": "Storage version of v1api20240701.MongoCluster_STATUS\nRepresents a DocumentDB cluster resource.",
       "properties": {
         "$propertyBag": {
           "additionalProperties": {
@@ -421,7 +421,7 @@
           "type": "string"
         },
         "properties": {
-          "description": "Storage version of v1api20240701.MongoClusterProperties_STATUS\nThe properties of a mongo cluster.",
+          "description": "Storage version of v1api20240701.MongoClusterProperties_STATUS\nThe properties of a DocumentDB cluster.",
           "properties": {
             "$propertyBag": {
               "additionalProperties": {
@@ -538,7 +538,7 @@
               "type": "string"
             },
             "replica": {
-              "description": "Storage version of v1api20240701.ReplicationProperties_STATUS\nReplica properties of the mongo cluster.",
+              "description": "Storage version of v1api20240701.ReplicationProperties_STATUS\nReplica properties of the DocumentDB cluster.",
               "properties": {
                 "$propertyBag": {
                   "additionalProperties": {
